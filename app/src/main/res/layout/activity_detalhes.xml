@@ -1,0 +1,53 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F4F5F0">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detalhes da Medição"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#222820"
+        android:layout_marginBottom="20dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/detailsText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="8dp" />
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/deleteButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="EXCLUIR MEDIÇÃO"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#A94442"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/detailsBackButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VOLTAR"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#DDE2D8"
+        android:textColor="#222820" />
+
+</LinearLayout>

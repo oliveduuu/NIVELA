@@ -1,0 +1,157 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Cabeçalho -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NIVELA"
+            android:textColor="#102B40"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nível Digital"
+            android:textColor="#516777"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Cartão principal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp"
+            android:background="@drawable/bg_level_card">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INCLINAÇÃO ATUAL"
+                android:textColor="#BBD0DF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08" />
+
+            <TextView
+                android:id="@+id/angleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0,0°"
+                android:textColor="#FFFFFF"
+                android:textSize="56sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aguardando sensor..."
+                android:textColor="#88E3B8"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Representação visual do nível -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="76dp"
+                android:background="@drawable/bg_bubble_track"
+                android:id="@+id/bubbleTrack">
+
+                <View
+                    android:layout_width="2dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:background="#88E3B8" />
+
+                <View
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_bubble"
+                    android:id="@+id/bubbleView"/>
+
+            </FrameLayout>
+
+            <Button
+                android:id="@+id/calibrateButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CALIBRAR NÍVEL"
+                android:textColor="#102B40"
+                android:backgroundTint="#88E3B8"
+                android:layout_marginTop="24dp" />
+
+            <Button
+                android:id="@+id/resetCalibrationButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="VOLTAR AO NÍVEL PADRÃO"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#28516B"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <!-- Ações principais -->
+        <Button
+            android:id="@+id/saveInclinationButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="SALVAR INCLINAÇÃO"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#185677"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/inclinationHistoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="HISTÓRICO DE INCLINAÇÕES"
+            android:textColor="#185677"
+            android:backgroundTint="#DCEAF1"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/measureButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📏  MEDIDAS E CENTRALIZAÇÃO"
+            android:textColor="#185677"
+            android:backgroundTint="#FFFFFF"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Posicione o celular sobre a superfície para verificar sua inclinação."
+            android:textColor="#516777"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>

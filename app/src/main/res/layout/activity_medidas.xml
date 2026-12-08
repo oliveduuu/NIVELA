@@ -1,0 +1,157 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Cabeçalho -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NIVELA"
+            android:textColor="#185677"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medidas e Centralização"
+            android:textColor="#102B40"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descubra a posição ideal para centralizar um objeto na parede."
+            android:textColor="#516777"
+            android:textSize="15sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Dimensões da parede -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="01  |  Dimensões da parede"
+            android:textColor="#102B40"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/wallWidthInput"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Largura da parede (cm)"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:paddingHorizontal="16dp"
+            android:textColor="#102B40"
+            android:textColorHint="#8495A2"
+            android:backgroundTint="#185677" />
+
+        <EditText
+            android:id="@+id/wallHeightInput"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Altura da parede (cm)"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:paddingHorizontal="16dp"
+            android:textColor="#102B40"
+            android:textColorHint="#8495A2"
+            android:backgroundTint="#185677"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Dimensões do objeto -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="02  |  Dimensões do objeto"
+            android:textColor="#102B40"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/objectWidthInput"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Largura do objeto (cm)"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:paddingHorizontal="16dp"
+            android:textColor="#102B40"
+            android:textColorHint="#8495A2"
+            android:backgroundTint="#185677" />
+
+        <EditText
+            android:id="@+id/objectHeightInput"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Altura do objeto (cm)"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:paddingHorizontal="16dp"
+            android:textColor="#102B40"
+            android:textColorHint="#8495A2"
+            android:backgroundTint="#185677"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Calcular -->
+
+        <Button
+            android:id="@+id/calculateButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="CALCULAR POSIÇÃO"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:backgroundTint="#185677" />
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informe as medidas acima para calcular a posição central do objeto."
+            android:textColor="#516777"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF" />
+
+        <!-- Navegação -->
+
+        <Button
+            android:id="@+id/levelButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="IR PARA O NÍVEL DIGITAL"
+            android:textColor="#185677"
+            android:textStyle="bold"
+            android:backgroundTint="#DCEAF1"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>
